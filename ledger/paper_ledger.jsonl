@@ -1409,3 +1409,7 @@
 {"type": "settlement", "ref_row": 1393, "settled_at": "2026-11-28T09:42:10.376289+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.36, "actual": 2}
 {"type": "settlement", "ref_row": 1394, "settled_at": "2026-11-28T09:42:10.376289+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.49, "actual": 4}
 {"type": "settlement", "ref_row": 1395, "settled_at": "2026-11-28T09:42:10.376289+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.5, "actual": 2}
+{"type": "ticket", "slot": "2026-11-28 17:00ET", "game_id": "401910046", "name": "3-leg", "logged_at": "2026-11-28T21:01:35.617627+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-11-28 17:00ET", "game_id": "401910046", "name": "5-leg", "logged_at": "2026-11-28T21:01:35.617627+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-11-28 17:00ET", "game_id": "401910046", "name": "8-leg", "logged_at": "2026-11-28T21:01:35.617627+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "paper_order", "slot": "2026-11-28 17:00ET", "logged_at": "2026-11-28T21:01:35.617627+00:00", "venue": "polymarket.com (international CLOB, read-only quote)", "executable_for_account": false, "side": "over", "price": 0.59, "units": 1, "game_id": "401910046", "player": "Trae Young", "stat": "ast", "line": 7.5, "ask": 0.59, "proxy_p": 0.5917, "edge": 0.003, "asset_id": "76989444778737325955932406035004490146244552786401179858834939126452935586951", "status": "OPEN"}

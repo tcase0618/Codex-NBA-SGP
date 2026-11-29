@@ -1428,3 +1428,7 @@
 {"type": "ticket", "slot": "2026-11-28 20:00ET", "game_id": "401910050", "name": "5-leg", "logged_at": "2026-11-28T23:32:58.429027+00:00", "status": "PASS", "note": "engine BLOCKED"}
 {"type": "ticket", "slot": "2026-11-28 20:00ET", "game_id": "401910050", "name": "8-leg", "logged_at": "2026-11-28T23:32:58.429027+00:00", "status": "PASS", "note": "engine BLOCKED"}
 {"type": "paper_order", "slot": "2026-11-28 20:00ET", "logged_at": "2026-11-28T23:32:58.429027+00:00", "venue": "polymarket.com (international CLOB, read-only quote)", "executable_for_account": false, "side": "over", "price": 0.77, "units": 1, "game_id": "401910048", "player": "Andrew Nembhard", "stat": "reb", "line": 1.5, "ask": 0.77, "proxy_p": 0.7833, "edge": 0.017, "asset_id": "102721309800927213804534922577707498986009688741519425115641316260896337745014", "status": "OPEN"}
+{"type": "settlement", "ref_row": 1414, "settled_at": "2026-11-29T09:42:18.754748+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.59, "actual": 7}
+{"type": "settlement", "ref_row": 1418, "settled_at": "2026-11-29T09:42:18.754748+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.51, "actual": 23}
+{"type": "settlement", "ref_row": 1419, "settled_at": "2026-11-29T09:42:18.754748+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.28, "actual": 1}
+{"type": "settlement", "ref_row": 1429, "settled_at": "2026-11-29T09:42:18.754748+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.77, "actual": 1}

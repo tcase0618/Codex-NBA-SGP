@@ -1432,3 +1432,12 @@
 {"type": "settlement", "ref_row": 1418, "settled_at": "2026-11-29T09:42:18.754748+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.51, "actual": 23}
 {"type": "settlement", "ref_row": 1419, "settled_at": "2026-11-29T09:42:18.754748+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.28, "actual": 1}
 {"type": "settlement", "ref_row": 1429, "settled_at": "2026-11-29T09:42:18.754748+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.77, "actual": 1}
+{"type": "ticket", "slot": "2026-11-29 15:30ET", "game_id": "401910054", "name": "3-leg", "logged_at": "2026-11-29T19:31:50.345059+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-11-29 15:30ET", "game_id": "401910054", "name": "5-leg", "logged_at": "2026-11-29T19:31:50.345059+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-11-29 15:30ET", "game_id": "401910054", "name": "8-leg", "logged_at": "2026-11-29T19:31:50.345059+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-11-29 15:30ET", "game_id": "401910051", "name": "3-leg", "logged_at": "2026-11-29T19:31:50.345059+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-11-29 15:30ET", "game_id": "401910051", "name": "5-leg", "logged_at": "2026-11-29T19:31:50.345059+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-11-29 15:30ET", "game_id": "401910051", "name": "8-leg", "logged_at": "2026-11-29T19:31:50.345059+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-11-29 15:30ET", "game_id": "401910052", "name": "3-leg", "logged_at": "2026-11-29T19:31:50.345059+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-11-29 15:30ET", "game_id": "401910052", "name": "5-leg", "logged_at": "2026-11-29T19:31:50.345059+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-11-29 15:30ET", "game_id": "401910052", "name": "8-leg", "logged_at": "2026-11-29T19:31:50.345059+00:00", "status": "PASS", "note": "engine BLOCKED"}

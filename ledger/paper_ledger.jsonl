@@ -1468,3 +1468,16 @@
 {"type": "settlement", "ref_row": 1446, "settled_at": "2026-11-30T09:42:35.167509+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.56, "actual": 3}
 {"type": "settlement", "ref_row": 1459, "settled_at": "2026-11-30T09:42:35.167509+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.52, "actual": 5}
 {"type": "settlement", "ref_row": 1460, "settled_at": "2026-11-30T09:42:35.167509+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.5, "actual": 1}
+{"type": "ticket", "slot": "2026-11-30 19:00ET", "game_id": "401910061", "name": "3-leg", "logged_at": "2026-11-30T23:02:14.730754+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-11-30 19:00ET", "game_id": "401910061", "name": "5-leg", "logged_at": "2026-11-30T23:02:14.730754+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-11-30 19:00ET", "game_id": "401910061", "name": "8-leg", "logged_at": "2026-11-30T23:02:14.730754+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-11-30 19:00ET", "game_id": "401910062", "name": "3-leg", "logged_at": "2026-11-30T23:02:14.730754+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-11-30 19:00ET", "game_id": "401910062", "name": "5-leg", "logged_at": "2026-11-30T23:02:14.730754+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-11-30 19:00ET", "game_id": "401910062", "name": "8-leg", "logged_at": "2026-11-30T23:02:14.730754+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-11-30 19:00ET", "game_id": "401910063", "name": "3-leg", "logged_at": "2026-11-30T23:02:14.730754+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-11-30 19:00ET", "game_id": "401910063", "name": "5-leg", "logged_at": "2026-11-30T23:02:14.730754+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-11-30 19:00ET", "game_id": "401910063", "name": "8-leg", "logged_at": "2026-11-30T23:02:14.730754+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-11-30 19:00ET", "game_id": "401910064", "name": "3-leg", "logged_at": "2026-11-30T23:02:14.730754+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-11-30 19:00ET", "game_id": "401910064", "name": "5-leg", "logged_at": "2026-11-30T23:02:14.730754+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-11-30 19:00ET", "game_id": "401910064", "name": "8-leg", "logged_at": "2026-11-30T23:02:14.730754+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "paper_order", "slot": "2026-11-30 19:00ET", "logged_at": "2026-11-30T23:02:14.730754+00:00", "venue": "polymarket.com (international CLOB, read-only quote)", "executable_for_account": false, "side": "over", "price": 0.53, "units": 1, "game_id": "401910063", "player": "Bennett Stirtz", "stat": "fg3m", "line": 1.5, "ask": 0.53, "proxy_p": 0.6383, "edge": 0.204, "asset_id": "46985292939858317438812402779851405293540043870890136486346063560031997182827", "status": "OPEN"}

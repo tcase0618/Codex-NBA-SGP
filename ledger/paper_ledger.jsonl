@@ -1487,3 +1487,6 @@
 {"type": "ticket", "slot": "2026-11-30 20:00ET", "game_id": "401910066", "name": "3-leg", "logged_at": "2026-12-01T00:02:23.699937+00:00", "status": "PASS", "note": "engine BLOCKED"}
 {"type": "ticket", "slot": "2026-11-30 20:00ET", "game_id": "401910066", "name": "5-leg", "logged_at": "2026-12-01T00:02:23.699937+00:00", "status": "PASS", "note": "engine BLOCKED"}
 {"type": "ticket", "slot": "2026-11-30 20:00ET", "game_id": "401910066", "name": "8-leg", "logged_at": "2026-12-01T00:02:23.699937+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-11-30 22:00ET", "game_id": "401910067", "name": "3-leg", "logged_at": "2026-12-01T02:01:59.190833+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-11-30 22:00ET", "game_id": "401910067", "name": "5-leg", "logged_at": "2026-12-01T02:01:59.190833+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-11-30 22:00ET", "game_id": "401910067", "name": "8-leg", "logged_at": "2026-12-01T02:01:59.190833+00:00", "status": "PASS", "note": "engine BLOCKED"}

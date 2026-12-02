@@ -1522,3 +1522,11 @@
 {"type": "ticket", "slot": "2026-12-01 23:00ET", "game_id": "401910074", "name": "3-leg", "logged_at": "2026-12-02T03:02:20.332696+00:00", "status": "PASS", "note": "engine BLOCKED"}
 {"type": "ticket", "slot": "2026-12-01 23:00ET", "game_id": "401910074", "name": "5-leg", "logged_at": "2026-12-02T03:02:20.332696+00:00", "status": "PASS", "note": "engine BLOCKED"}
 {"type": "ticket", "slot": "2026-12-01 23:00ET", "game_id": "401910074", "name": "8-leg", "logged_at": "2026-12-02T03:02:20.332696+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "settlement", "ref_row": 1508, "settled_at": "2026-12-02T09:42:03.035975+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.53, "actual": 0}
+{"type": "settlement", "ref_row": 1509, "settled_at": "2026-12-02T09:42:03.035975+00:00", "source": "ESPN final box score", "result": "LOST", "legs": ["Kris Dunn o4.5 pts: 2 LOST", "Devin Booker o0.5 fg3m: 2 WON", "Miles Bridges o1.5 ast: 4 WON"], "pnl_units_at_fair": -1.0}
+{"type": "settlement", "ref_row": 1512, "settled_at": "2026-12-02T09:42:03.035975+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.55, "actual": 2}
+{"type": "settlement", "ref_row": 1513, "settled_at": "2026-12-02T09:42:03.035975+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.13, "actual": 2}
+{"type": "settlement", "ref_row": 1514, "settled_at": "2026-12-02T09:42:03.035975+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.25, "actual": 4}
+{"type": "settlement", "ref_row": 1515, "settled_at": "2026-12-02T09:42:03.035975+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.77, "actual": 1}
+{"type": "settlement", "ref_row": 1519, "settled_at": "2026-12-02T09:42:03.035975+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.31, "actual": 6}
+{"type": "settlement", "ref_row": 1520, "settled_at": "2026-12-02T09:42:03.035975+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.47, "actual": 4}

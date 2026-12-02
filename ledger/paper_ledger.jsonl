@@ -1500,3 +1500,10 @@
 {"type": "ticket", "slot": "2026-12-01 19:00ET", "game_id": "401910070", "name": "3-leg", "logged_at": "2026-12-01T23:01:41.835620+00:00", "status": "PASS", "note": "engine BLOCKED"}
 {"type": "ticket", "slot": "2026-12-01 19:00ET", "game_id": "401910070", "name": "5-leg", "logged_at": "2026-12-01T23:01:41.835620+00:00", "status": "PASS", "note": "engine BLOCKED"}
 {"type": "ticket", "slot": "2026-12-01 19:00ET", "game_id": "401910070", "name": "8-leg", "logged_at": "2026-12-01T23:01:41.835620+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-01 20:00ET", "game_id": "401910071", "name": "3-leg", "logged_at": "2026-12-02T00:01:40.301457+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-01 20:00ET", "game_id": "401910071", "name": "5-leg", "logged_at": "2026-12-02T00:01:40.301457+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-01 20:00ET", "game_id": "401910071", "name": "8-leg", "logged_at": "2026-12-02T00:01:40.301457+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-01 20:00ET", "game_id": "401910072", "name": "3-leg", "logged_at": "2026-12-02T00:01:40.301457+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-01 20:00ET", "game_id": "401910072", "name": "5-leg", "logged_at": "2026-12-02T00:01:40.301457+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-01 20:00ET", "game_id": "401910072", "name": "8-leg", "logged_at": "2026-12-02T00:01:40.301457+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "paper_order", "slot": "2026-12-01 20:00ET", "logged_at": "2026-12-02T00:01:40.301457+00:00", "venue": "polymarket.com (international CLOB, read-only quote)", "executable_for_account": false, "side": "over", "price": 0.53, "units": 1, "game_id": "401910072", "player": "Alperen Sengun", "stat": "fg3m", "line": 0.5, "ask": 0.53, "proxy_p": 0.7083, "edge": 0.336, "asset_id": "55034474150530647401021850330274235403597567708652953028135596823022304706448", "status": "OPEN"}

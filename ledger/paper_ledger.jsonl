@@ -1592,3 +1592,11 @@
 {"type": "ticket", "slot": "2026-12-03 22:00ET", "game_id": "401910089", "name": "5-leg", "logged_at": "2026-12-04T02:01:13.302250+00:00", "status": "PASS", "note": "engine BLOCKED"}
 {"type": "ticket", "slot": "2026-12-03 22:00ET", "game_id": "401910089", "name": "8-leg", "logged_at": "2026-12-04T02:01:13.302250+00:00", "status": "PASS", "note": "engine BLOCKED"}
 {"type": "paper_order", "slot": "2026-12-03 22:00ET", "logged_at": "2026-12-04T02:01:13.302250+00:00", "venue": "polymarket.com (international CLOB, read-only quote)", "executable_for_account": false, "side": "over", "price": 0.57, "units": 1, "game_id": "401910089", "player": "Ace Bailey", "stat": "ast", "line": 1.5, "ask": 0.57, "proxy_p": 0.585, "edge": 0.026, "asset_id": "6186754902648902577630182532800522320475323401890266889682940029753555358732", "status": "OPEN"}
+{"type": "settlement", "ref_row": 1583, "settled_at": "2026-12-04T09:41:48.643584+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.58, "actual": 12}
+{"type": "settlement", "ref_row": 1584, "settled_at": "2026-12-04T09:41:48.643584+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.41, "actual": 2}
+{"type": "settlement", "ref_row": 1585, "settled_at": "2026-12-04T09:41:48.643584+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.42, "actual": 10}
+{"type": "settlement", "ref_row": 1586, "settled_at": "2026-12-04T09:41:48.643584+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.61, "actual": 3}
+{"type": "settlement", "ref_row": 1587, "settled_at": "2026-12-04T09:41:48.643584+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.51, "actual": 16}
+{"type": "settlement", "ref_row": 1588, "settled_at": "2026-12-04T09:41:48.643584+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.48, "actual": 12}
+{"type": "settlement", "ref_row": 1589, "settled_at": "2026-12-04T09:41:48.643584+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.41, "actual": 3}
+{"type": "settlement", "ref_row": 1593, "settled_at": "2026-12-04T09:41:48.643584+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.43, "actual": 4}

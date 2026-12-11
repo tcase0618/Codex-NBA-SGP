@@ -1778,3 +1778,4 @@
 {"type": "ticket", "slot": "2026-12-10 22:30ET", "game_id": "401937117", "name": "3-leg", "logged_at": "2026-12-11T01:02:49.966115+00:00", "status": "PASS", "note": "engine BLOCKED"}
 {"type": "ticket", "slot": "2026-12-10 22:30ET", "game_id": "401937117", "name": "5-leg", "logged_at": "2026-12-11T01:02:49.966115+00:00", "status": "PASS", "note": "engine BLOCKED"}
 {"type": "ticket", "slot": "2026-12-10 22:30ET", "game_id": "401937117", "name": "8-leg", "logged_at": "2026-12-11T01:02:49.966115+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "settlement", "ref_row": 1776, "settled_at": "2026-12-11T09:41:36.325861+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.64, "actual": 1}

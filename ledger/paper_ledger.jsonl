@@ -1762,3 +1762,19 @@
 {"type": "ticket", "slot": "2026-12-10 20:00ET", "game_id": "401938765", "name": "3-leg", "logged_at": "2026-12-10T23:03:48.179644+00:00", "status": "PASS", "note": "engine BLOCKED"}
 {"type": "ticket", "slot": "2026-12-10 20:00ET", "game_id": "401938765", "name": "5-leg", "logged_at": "2026-12-10T23:03:48.179644+00:00", "status": "PASS", "note": "engine BLOCKED"}
 {"type": "ticket", "slot": "2026-12-10 20:00ET", "game_id": "401938765", "name": "8-leg", "logged_at": "2026-12-10T23:03:48.179644+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-10 21:00ET", "game_id": "401937113", "name": "3-leg", "logged_at": "2026-12-11T01:01:33.204549+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-10 21:00ET", "game_id": "401937113", "name": "5-leg", "logged_at": "2026-12-11T01:01:33.204549+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-10 21:00ET", "game_id": "401937113", "name": "8-leg", "logged_at": "2026-12-11T01:01:33.204549+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-10 22:00ET", "game_id": "401937114", "name": "3-leg", "logged_at": "2026-12-11T01:02:11.519717+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-10 22:00ET", "game_id": "401937114", "name": "5-leg", "logged_at": "2026-12-11T01:02:11.519717+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-10 22:00ET", "game_id": "401937114", "name": "8-leg", "logged_at": "2026-12-11T01:02:11.519717+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-10 22:00ET", "game_id": "401937115", "name": "3-leg", "logged_at": "2026-12-11T01:02:11.519717+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-10 22:00ET", "game_id": "401937115", "name": "5-leg", "logged_at": "2026-12-11T01:02:11.519717+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-10 22:00ET", "game_id": "401937115", "name": "8-leg", "logged_at": "2026-12-11T01:02:11.519717+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-10 22:00ET", "game_id": "401937116", "name": "3-leg", "logged_at": "2026-12-11T01:02:11.519717+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-10 22:00ET", "game_id": "401937116", "name": "5-leg", "logged_at": "2026-12-11T01:02:11.519717+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-10 22:00ET", "game_id": "401937116", "name": "8-leg", "logged_at": "2026-12-11T01:02:11.519717+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "paper_order", "slot": "2026-12-10 22:00ET", "logged_at": "2026-12-11T01:02:11.519717+00:00", "venue": "polymarket.com (international CLOB, read-only quote)", "executable_for_account": false, "side": "over", "price": 0.64, "units": 1, "game_id": "401937116", "player": "Rudy Gobert", "stat": "ast", "line": 1.5, "ask": 0.64, "proxy_p": 0.8083, "edge": 0.263, "asset_id": "58546496457552049719814930511474694764641287593841558328430603655171406535099", "status": "OPEN"}
+{"type": "ticket", "slot": "2026-12-10 22:30ET", "game_id": "401937117", "name": "3-leg", "logged_at": "2026-12-11T01:02:49.966115+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-10 22:30ET", "game_id": "401937117", "name": "5-leg", "logged_at": "2026-12-11T01:02:49.966115+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-10 22:30ET", "game_id": "401937117", "name": "8-leg", "logged_at": "2026-12-11T01:02:49.966115+00:00", "status": "PASS", "note": "engine BLOCKED"}

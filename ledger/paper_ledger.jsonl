@@ -2062,3 +2062,10 @@
 {"type": "settlement", "ref_row": 2042, "settled_at": "2026-12-17T09:41:38.619255+00:00", "source": "ESPN final box score", "result": "VOID", "pnl_units": 0.0, "actual": null}
 {"type": "settlement", "ref_row": 2046, "settled_at": "2026-12-17T09:41:38.619255+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.48, "actual": 1}
 {"type": "settlement", "ref_row": 2047, "settled_at": "2026-12-17T09:41:38.619255+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.48, "actual": 15}
+{"type": "ticket", "slot": "2026-12-17 19:00ET", "game_id": "401910130", "name": "3-leg", "logged_at": "2026-12-17T23:01:14.170583+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-17 19:00ET", "game_id": "401910130", "name": "5-leg", "logged_at": "2026-12-17T23:01:14.170583+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-17 19:00ET", "game_id": "401910130", "name": "8-leg", "logged_at": "2026-12-17T23:01:14.170583+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-17 19:00ET", "game_id": "401910131", "name": "3-leg", "logged_at": "2026-12-17T23:01:14.170583+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-17 19:00ET", "game_id": "401910131", "name": "5-leg", "logged_at": "2026-12-17T23:01:14.170583+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-17 19:00ET", "game_id": "401910131", "name": "8-leg", "logged_at": "2026-12-17T23:01:14.170583+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "paper_order", "slot": "2026-12-17 19:00ET", "logged_at": "2026-12-17T23:01:14.170583+00:00", "venue": "polymarket.com (international CLOB, read-only quote)", "executable_for_account": false, "side": "over", "price": 0.54, "units": 1, "game_id": "401910130", "player": "Donovan Clingan", "stat": "reb", "line": 11.5, "ask": 0.54, "proxy_p": 0.64, "edge": 0.185, "asset_id": "772644051690789730020992748156919742680599899832096806062834094947153477632", "status": "OPEN"}

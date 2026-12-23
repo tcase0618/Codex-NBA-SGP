@@ -2294,3 +2294,7 @@
 {"type": "ticket", "slot": "2026-12-22 22:30ET", "game_id": "401910171", "name": "3-leg", "logged_at": "2026-12-23T02:31:26.803521+00:00", "status": "PASS", "note": "engine BLOCKED"}
 {"type": "ticket", "slot": "2026-12-22 22:30ET", "game_id": "401910171", "name": "5-leg", "logged_at": "2026-12-23T02:31:26.803521+00:00", "status": "PASS", "note": "engine BLOCKED"}
 {"type": "ticket", "slot": "2026-12-22 22:30ET", "game_id": "401910171", "name": "8-leg", "logged_at": "2026-12-23T02:31:26.803521+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "settlement", "ref_row": 2286, "settled_at": "2026-12-23T09:41:39.781490+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.47, "actual": 3}
+{"type": "settlement", "ref_row": 2287, "settled_at": "2026-12-23T09:41:39.781490+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.55, "actual": 3}
+{"type": "settlement", "ref_row": 2288, "settled_at": "2026-12-23T09:41:39.781490+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.46, "actual": 1}
+{"type": "settlement", "ref_row": 2292, "settled_at": "2026-12-23T09:41:39.781490+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.52, "actual": 14}

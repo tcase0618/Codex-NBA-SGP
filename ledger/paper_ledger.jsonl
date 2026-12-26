@@ -2380,3 +2380,7 @@
 {"type": "settlement", "ref_row": 2371, "settled_at": "2026-12-26T09:41:42.320727+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.45, "actual": 0}
 {"type": "settlement", "ref_row": 2375, "settled_at": "2026-12-26T09:41:42.320727+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.56, "actual": 2}
 {"type": "settlement", "ref_row": 2376, "settled_at": "2026-12-26T09:41:42.320727+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.44, "actual": 16}
+{"type": "ticket", "slot": "2026-12-26 13:00ET", "game_id": "401910187", "name": "3-leg", "logged_at": "2026-12-26T17:01:24.884854+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-26 13:00ET", "game_id": "401910187", "name": "5-leg", "logged_at": "2026-12-26T17:01:24.884854+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "ticket", "slot": "2026-12-26 13:00ET", "game_id": "401910187", "name": "8-leg", "logged_at": "2026-12-26T17:01:24.884854+00:00", "status": "PASS", "note": "engine BLOCKED"}
+{"type": "paper_order", "slot": "2026-12-26 13:00ET", "logged_at": "2026-12-26T17:01:24.884854+00:00", "venue": "polymarket.com (international CLOB, read-only quote)", "executable_for_account": false, "side": "over", "price": 0.53, "units": 1, "game_id": "401910187", "player": "AJ Dybantsa", "stat": "reb", "line": 6.5, "ask": 0.53, "proxy_p": 0.6333, "edge": 0.195, "asset_id": "879419308167902408692806051353481735565259415193216652703578968316696330240", "status": "OPEN"}

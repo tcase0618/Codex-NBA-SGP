@@ -2828,3 +2828,86 @@
 {"type": "paper_order", "slot": "2027-01-01 21:30ET", "logged_at": "2027-01-02T01:31:30.724171+00:00", "venue": "polymarket.com (international CLOB, read-only quote)", "executable_for_account": false, "side": "over", "price": 0.52, "units": 1, "game_id": "401910240", "player": "Keyonte George", "stat": "pts", "line": 18.5, "ask": 0.52, "proxy_p": 0.565, "edge": 0.087, "asset_id": "738247491611949451538440789427833048438854199983271773601743162669906526208", "status": "OPEN"}
 {"type": "paper_order", "slot": "2027-01-01 21:30ET", "logged_at": "2027-01-02T01:31:30.724171+00:00", "venue": "polymarket.com (international CLOB, read-only quote)", "executable_for_account": false, "side": "over", "price": 0.61, "units": 1, "game_id": "401910240", "player": "Brice Sensabaugh", "stat": "ast", "line": 1.5, "ask": 0.61, "proxy_p": 0.6633, "edge": 0.087, "asset_id": "536904202016878844684051500914289750760114728161174203743389734825623552000", "status": "OPEN"}
 {"type": "paper_order", "slot": "2027-01-01 21:30ET", "logged_at": "2027-01-02T01:31:30.724171+00:00", "venue": "polymarket.com (international CLOB, read-only quote)", "executable_for_account": false, "side": "over", "price": 0.64, "units": 1, "game_id": "401910240", "player": "Brice Sensabaugh", "stat": "fg3m", "line": 1.5, "ask": 0.64, "proxy_p": 0.74, "edge": 0.156, "asset_id": "739736575909993094340658794475194454359517098339856870398386550591914508288", "status": "OPEN"}
+{"type": "settlement", "ref_row": 2735, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "legs": ["Devin Vassell o1.5 fg3m: 3 WON", "AJ Dybantsa o6.5 reb: 8 WON", "Trae Young o7.5 ast: 8 WON"], "pnl_units_at_fair": 4.62}
+{"type": "settlement", "ref_row": 2738, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.45, "actual": 8}
+{"type": "settlement", "ref_row": 2739, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.64, "actual": 1}
+{"type": "settlement", "ref_row": 2740, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.42, "actual": 19}
+{"type": "settlement", "ref_row": 2741, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.84, "actual": 1}
+{"type": "settlement", "ref_row": 2742, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.39, "actual": 3}
+{"type": "settlement", "ref_row": 2743, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.51, "actual": 24}
+{"type": "settlement", "ref_row": 2744, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.62, "actual": 1}
+{"type": "settlement", "ref_row": 2745, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.61, "actual": 1}
+{"type": "settlement", "ref_row": 2746, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.45, "actual": 23}
+{"type": "settlement", "ref_row": 2747, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.47, "actual": 8}
+{"type": "settlement", "ref_row": 2748, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.18, "actual": 4}
+{"type": "settlement", "ref_row": 2749, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.67, "actual": 0}
+{"type": "settlement", "ref_row": 2750, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "legs": ["Daniss Jenkins o3.5 reb: 2 LOST", "Wendell Carter Jr. o1.5 ast: 3 WON", "Desmond Bane o2.5 fg3m: 1 LOST"], "pnl_units_at_fair": -1.0}
+{"type": "settlement", "ref_row": 2751, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "legs": ["Daniss Jenkins o3.5 reb: 2 LOST", "Tristan da Silva o2.5 fg3m: 1 LOST", "Anthony Black o1.5 ast: 4 WON", "Desmond Bane o1.5 ast: 3 WON", "Ausar Thompson o3.5 ast: 6 WON"], "pnl_units_at_fair": -1.0}
+{"type": "settlement", "ref_row": 2752, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "legs": ["Daniss Jenkins o3.5 reb: 2 LOST", "Tristan da Silva o2.5 fg3m: 1 LOST", "Kevin Huerter o3.5 reb: 1 LOST", "Anthony Black o1.5 ast: 4 WON", "Desmond Bane o1.5 ast: 3 WON", "Ausar Thompson o3.5 ast: 6 WON", "Isaiah Joe o2.5 fg3m: 1 LOST", "Wendell Carter Jr. o1.5 ast: 3 WON"], "pnl_units_at_fair": -1.0}
+{"type": "settlement", "ref_row": 2753, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "legs": ["Brandon Ingram o4.5 reb: 2 LOST", "Immanuel Quickley o1.5 fg3m: 3 WON", "Max Strus o2.5 ast: 4 WON"], "pnl_units_at_fair": -1.0}
+{"type": "settlement", "ref_row": 2756, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "legs": ["VJ Edgecombe o3.5 ast: None VOID", "Tyler Herro o1.5 ast: 1 LOST", "LeBron James o16.5 pts: 17 WON"], "pnl_units_at_fair": -1.0}
+{"type": "settlement", "ref_row": 2759, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.48, "actual": 20}
+{"type": "settlement", "ref_row": 2760, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.17, "actual": 3}
+{"type": "settlement", "ref_row": 2761, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.62, "actual": 1}
+{"type": "settlement", "ref_row": 2762, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.51, "actual": 14}
+{"type": "settlement", "ref_row": 2763, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.35, "actual": 1}
+{"type": "settlement", "ref_row": 2764, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.59, "actual": 5}
+{"type": "settlement", "ref_row": 2765, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.51, "actual": 20}
+{"type": "settlement", "ref_row": 2766, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.49, "actual": 6}
+{"type": "settlement", "ref_row": 2767, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.48, "actual": 3}
+{"type": "settlement", "ref_row": 2768, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.4, "actual": 4}
+{"type": "settlement", "ref_row": 2769, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.46, "actual": 2}
+{"type": "settlement", "ref_row": 2770, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.53, "actual": 1}
+{"type": "settlement", "ref_row": 2771, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.49, "actual": 14}
+{"type": "settlement", "ref_row": 2772, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.59, "actual": 1}
+{"type": "settlement", "ref_row": 2773, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.49, "actual": 4}
+{"type": "settlement", "ref_row": 2774, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.47, "actual": 14}
+{"type": "settlement", "ref_row": 2775, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.24, "actual": 6}
+{"type": "settlement", "ref_row": 2776, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.5, "actual": 7}
+{"type": "settlement", "ref_row": 2777, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.5, "actual": 1}
+{"type": "settlement", "ref_row": 2778, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.55, "actual": 6}
+{"type": "settlement", "ref_row": 2779, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.11, "actual": 4}
+{"type": "settlement", "ref_row": 2780, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.4, "actual": 1}
+{"type": "settlement", "ref_row": 2781, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.47, "actual": 25}
+{"type": "settlement", "ref_row": 2782, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.41, "actual": 2}
+{"type": "settlement", "ref_row": 2783, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.42, "actual": 5}
+{"type": "settlement", "ref_row": 2784, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.51, "actual": 0}
+{"type": "settlement", "ref_row": 2785, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.48, "actual": 1}
+{"type": "settlement", "ref_row": 2786, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.55, "actual": 5}
+{"type": "settlement", "ref_row": 2787, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.46, "actual": 0}
+{"type": "settlement", "ref_row": 2788, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.49, "actual": 2}
+{"type": "settlement", "ref_row": 2789, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.52, "actual": 0}
+{"type": "settlement", "ref_row": 2790, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.39, "actual": 0}
+{"type": "settlement", "ref_row": 2791, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.48, "actual": 4}
+{"type": "settlement", "ref_row": 2792, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.5, "actual": 5}
+{"type": "settlement", "ref_row": 2793, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.25, "actual": 3}
+{"type": "settlement", "ref_row": 2794, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.5, "actual": 17}
+{"type": "settlement", "ref_row": 2795, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.12, "actual": 11}
+{"type": "settlement", "ref_row": 2796, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.55, "actual": 1}
+{"type": "settlement", "ref_row": 2797, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.54, "actual": 4}
+{"type": "settlement", "ref_row": 2798, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.42, "actual": 4}
+{"type": "settlement", "ref_row": 2799, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.93, "actual": 1}
+{"type": "settlement", "ref_row": 2800, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.46, "actual": 6}
+{"type": "settlement", "ref_row": 2801, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.56, "actual": 4}
+{"type": "settlement", "ref_row": 2802, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.25, "actual": 5}
+{"type": "settlement", "ref_row": 2803, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.53, "actual": 9}
+{"type": "settlement", "ref_row": 2804, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "VOID", "pnl_units": 0.0, "actual": null}
+{"type": "settlement", "ref_row": 2805, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "VOID", "pnl_units": 0.0, "actual": null}
+{"type": "settlement", "ref_row": 2806, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "VOID", "pnl_units": 0.0, "actual": null}
+{"type": "settlement", "ref_row": 2810, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.51, "actual": 2}
+{"type": "settlement", "ref_row": 2811, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.45, "actual": 5}
+{"type": "settlement", "ref_row": 2812, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.41, "actual": 0}
+{"type": "settlement", "ref_row": 2813, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.48, "actual": 3}
+{"type": "settlement", "ref_row": 2814, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.47, "actual": 18}
+{"type": "settlement", "ref_row": 2815, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.5, "actual": 4}
+{"type": "settlement", "ref_row": 2816, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.49, "actual": 4}
+{"type": "settlement", "ref_row": 2817, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.47, "actual": 16}
+{"type": "settlement", "ref_row": 2818, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.54, "actual": 3}
+{"type": "settlement", "ref_row": 2819, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.49, "actual": 0}
+{"type": "settlement", "ref_row": 2820, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.47, "actual": 7}
+{"type": "settlement", "ref_row": 2824, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.36, "actual": 4}
+{"type": "settlement", "ref_row": 2825, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.51, "actual": 2}
+{"type": "settlement", "ref_row": 2826, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.47, "actual": 3}
+{"type": "settlement", "ref_row": 2827, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.52, "actual": 14}
+{"type": "settlement", "ref_row": 2828, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "WON", "pnl_units": 0.39, "actual": 3}
+{"type": "settlement", "ref_row": 2829, "settled_at": "2027-01-02T09:41:50.457878+00:00", "source": "ESPN final box score", "result": "LOST", "pnl_units": -0.64, "actual": 1}
